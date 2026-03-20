@@ -1,0 +1,54 @@
+.public-navbar {
+  min-height: 70px;
+  z-index: 1050;
+  width: 100%;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+/* Emphasize auth links */
+.login-link {
+  border: 1px solid white;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.register-link {
+  background-color: #198754;
+  color: #e6f5f3 !important;
+  border-radius: 4px;
+  margin-left: 10px;
+  font-weight: 500;
+  border: 1px solid white;
+  border-radius: 4px;
+}
+
+.register-link:hover {
+  background-color: #e6f5f3;
+  color: #198754 !important;
+}
+
+/* Make regular nav links have same hover as register */
+.nav-link {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #e6f5f3 !important;
+  color: #198754 !important;
+  border-radius: 4px;
+}
+
+.login-link {
+  border: 1px solid white;
+  border-radius: 4px;
+  margin-left: 10px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.login-link:hover {
+  background-color: #e6f5f3;
+  color: #198754 !important;
+}

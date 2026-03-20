@@ -1,0 +1,76 @@
+/* Remove link underline */
+.statcard-link {
+  text-decoration: none;
+}
+
+/* Card base */
+.stat-card {
+  border: none;
+  border-radius: 14px;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+/* Hover effect (very important for modern look) */
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Card body layout */
+.stat-card-body {
+  display: flex;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  color: #fff;
+}
+
+/* Icon styling */
+.stat-icon {
+  font-size: 2.6rem;
+  opacity: 0.85;
+  margin-right: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Text content */
+.stat-content {
+  flex: 1;
+}
+
+.stat-title {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.stat-value {
+  margin: 0.2rem 0;
+  font-weight: 700;
+}
+
+.stat-subtitle {
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+/* Optional: fine-tune bootstrap bg colors */
+.bg-success {
+  background: linear-gradient(135deg, #198754, #2ecc71);
+}
+
+.bg-warning {
+  background: linear-gradient(135deg, #ffc107, #f39c12);
+  color: #212529;
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, #0d6efd, #3498db);
+}
+
+.bg-info {
+  background: linear-gradient(135deg, #0dcaf0, #17a2b8);
+}

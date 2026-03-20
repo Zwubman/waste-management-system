@@ -1,0 +1,126 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* the style for the home page */
+:root {
+  --primary-green: #2d6a4f;
+  --light-green: #95d5b2;
+}
+
+/* Override min-height for home page */
+.App.admin-layout.home-page-layout {
+  min-height: auto;
+  height: auto;
+}
+
+.landing-page {
+  overflow-x: hidden;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+.public-content {
+  padding-top: 70px;
+}
+
+/* About page styles */
+.about-page {
+  overflow-x: hidden;
+}
+
+.hero-section-about {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-section-about::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+  z-index: 1;
+}
+
+.hero-section-about .container {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, var(--primary-green) 0%, #1b5e3f 100%);
+}
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
+  clip-path: ellipse(150% 100% at 50% 0%); /* Creates the bottom curve */
+}
+
+.text-success-light {
+  color: var(--light-green);
+}
+
+.cta-section {
+
+  background-size: cover;
+  padding: 100px 0;
+}
+
+.btn-warning {
+  background-color: #e67e22 !important; /* The orange from your "Request Demo" button */
+  border: none;
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
