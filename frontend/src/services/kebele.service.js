@@ -1,41 +1,18 @@
-const API_URL = "http://localhost:4000";
-// the frontend service function to fetch all the kebele types
-const fetchKebeleTypes = async () => {
+import axios from 'axios';
+
+// ባክኤንድሽ የሚሰራበት አድራሻ
+const API_URL = 'http://localhost:5000/api/kebeles';
+
+const fetchAllKebeles = async () => {
   try {
-    const response = await fetch(`http://localhost:4000/api/kebele/types`);
-    console.log(response);
-    const data = await response.json();
-    console.log(data);
-    return data;
+    const response = await axios.get(API_URL);
+    // ባክኤንድሽ የሚልከው { success: true, data: [...] } ስለሆነ response.data እንመልሳለን
+    return response.data; 
   } catch (error) {
-    console.error("Fetch error:", error);
-    return [];
-  }
-};
-// the frontend service function to send the new kebele data to the backend to add it to the database
-const addKebele = async (formData) => {
-  const response = await fetch(`${API_URL}/api/kebele/add`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(formData),
-  });
-  return await response.json();
-};
-// the frontend service function to fetch kebeles of a given sub-city
-const fetchKebelesBySubCity = async (subCityId) => {
-  console.log("subCityId:", subCityId);
-  try {
-    const response = await fetch(`${API_URL}/api/kebele/subcity/${subCityId}`);
-    console.log("response:", response);
-    const data = await response.json();
-    console.log("data:", data);
-    return data;
-  } catch (err) {
-    console.error("Fetch error:", err);
-    return []; // optional: prevent frontend crash
+    console.error("Axios Error Details:", error);
+    throw error;
   }
 };
 
-// export all the kebele service functions
-const kebeleService = { fetchKebeleTypes, addKebele, fetchKebelesBySubCity };
+const kebeleService = { fetchAllKebeles };
 export default kebeleService;
